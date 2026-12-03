@@ -91,10 +91,10 @@ main:
     year: 2026
     topic: llms
 
-  - title: "Compositional Generalization through Brain-inspired Geometric Constraints on Representation Structure"
+  - title: "Compositional Generalization through Neuroscience-inspired Geometric Constraints on Representation Structure"
     authors: "<span class=\"publication-self-author\">Chenming Shang</span>, Shiji Zhou, Hengyuan Zhang, Xinchen Zhang, Yuwang Wang, Yujiu Yang"
-    conference_short: "Under review"
-    conference: "Under review at Nature Machine Intelligence"
+    conference_short: "npj Artificial Intelligence"
+    conference: "npj Artificial Intelligence"
     year: 2025
     lead_author: true
     topic: representation-learning
