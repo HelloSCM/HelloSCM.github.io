@@ -97,7 +97,12 @@ main:
     conference: "npj Artificial Intelligence"
     year: 2025
     lead_author: true
+    selected: true
+    featured_order: 4
     topic: representation-learning
+    code: "https://github.com/HelloSCM/PS-CG"
+    image: /assets/img/publications/ps-cg.png
+    image_alt: "Figure 1 illustrating compositional generalization, geometric constraints, and learned representations"
 
   - title: "ShifCon: Enhancing Non-Dominant Language Capabilities with a Shift-based Multilingual Contrastive Framework"
     authors: "Hengyuan Zhang<sup title=\"Equal contribution\">*</sup>, <span class=\"publication-self-author\">Chenming Shang</span><sup title=\"Equal contribution\">*</sup>, Sizhe Wang, Dongdong Zhang<sup title=\"Corresponding author\">†</sup>, Yiyao Yu, Feng Yao, Renliang Sun, Yujiu Yang<sup title=\"Corresponding author\">†</sup>, Furu Wei"
